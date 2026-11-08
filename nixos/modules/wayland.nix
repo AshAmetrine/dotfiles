@@ -55,12 +55,12 @@
   i18n.inputMethod.fcitx5.waylandFrontend = true;
 
   services = {
-    greetd = {
+    zgsld-agetty = {
       enable = true;
-      settings.default_session = {
-        command = "${pkgs.tuigreet}/bin/tuigreet --time --cmd niri-session";
+      session = {
+        type = "wayland";
+        command = "${config.programs.niri.package}/bin/niri-session";
       };
-      useTextGreeter = true;
     };
   };
 
