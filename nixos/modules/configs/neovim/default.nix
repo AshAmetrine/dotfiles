@@ -304,8 +304,13 @@
         disable_netrw = true;
         actions.open_file.resize_window = true;
         filters = {
-          custom = [ "node_modules" ];
-          dotfiles = true;
+          custom = [
+            "node_modules"
+            "^\\.git$"
+            "^\\.jj$"
+          ];
+          dotfiles = false;
+          git_ignored = true;
         };
         renderer = {
           highlight_git = true;
