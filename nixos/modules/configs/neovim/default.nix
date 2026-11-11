@@ -83,7 +83,7 @@
         silent = false;
       }
       {
-        action = "function() require('conform').format({ async = true, lsp_format = 'fallback', timeout_ms = 1000 }) end";
+        action = "function() require('conform').format({ async = true, timeout_ms = 1000 }) end";
         key = "<leader>f";
         mode = "n";
         desc = "Format buffer with conform";
@@ -285,11 +285,21 @@
     };
     formatter.conform-nvim = {
       enable = true;
-      setupOpts.formatters_by_ft = {
-        _ = [ "trim_whitespace" ];
-        lua = [ "stylua" ];
-        nix = [ "nixfmt" ];
-        zig = [ "zigfmt" ];
+      setupOpts = {
+        default_format_opts.lsp_format = "fallback";
+        format_on_save = {
+          timeout_ms = 1000;
+        };
+        format_after_save = null;
+        formatters_by_ft = {
+          _ = {
+            "@1" = "trim_whitespace";
+            lsp_format = "prefer";
+          };
+          lua = [ "stylua" ];
+          nix = [ "nixfmt" ];
+          zig = [ "zigfmt" ];
+        };
       };
     };
     filetree.nvimTree = {
