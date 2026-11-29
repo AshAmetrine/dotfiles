@@ -112,7 +112,7 @@
 
       # Dev Tools
       codex
-      unstable.playwright-mcp
+      playwright-mcp
       git
       jujutsu
 
@@ -216,10 +216,13 @@
   };
 
   nix = {
-    settings.experimental-features = [
-      "nix-command"
-      "flakes"
-    ];
+    settings = {
+      auto-optimise-store = true;
+      experimental-features = [
+        "nix-command"
+        "flakes"
+      ];
+    };
   };
 
   # Tokyonight-storm
