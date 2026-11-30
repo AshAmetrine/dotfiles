@@ -60,6 +60,8 @@
       session = {
         type = "wayland";
         command = "${config.programs.niri.package}/bin/niri-session";
+        # The wrapper can exit before the compositor during shutdown.
+        logoutCommand = "${pkgs.systemd}/bin/systemctl --user stop niri.service";
       };
     };
   };

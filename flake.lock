@@ -239,7 +239,7 @@
         "type": "github"
       }
     },
-    "treefmt-nix_2": {
+    "treefmt-nix": {
       "inputs": {
         "nixpkgs": [
           "zgsld-agetty",
@@ -286,16 +286,16 @@
         "nixpkgs": [
           "nixpkgs"
         ],
-        "treefmt-nix": "treefmt-nix_2",
+        "treefmt-nix": "treefmt-nix",
         "zig2nix": "zig2nix",
         "zls-flake": "zls-flake"
       },
       "locked": {
-        "lastModified": 1795969781,
-        "narHash": "sha256-ph5svGzRMMcOiT/w6a5Q2d6JwvOxmBCZKSkCq2H0nZE=",
+        "lastModified": 1796060697,
+        "narHash": "sha256-FRU/4bBC+RI+JPUIzUbbdMS5vDiq3UG9TK0hHOX34Kc=",
         "owner": "AshAmetrine",
         "repo": "zgsld-agetty",
-        "rev": "a11188cffc1bb1f5061c9321e87ccb475b6f057f",
+        "rev": "22d2d6db4da7d3c0750dd8a9cb912160b86e1757",
         "type": "github"
       },
       "original": {
