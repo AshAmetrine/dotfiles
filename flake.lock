@@ -291,11 +291,11 @@
         "zls-flake": "zls-flake"
       },
       "locked": {
-        "lastModified": 1796060697,
-        "narHash": "sha256-FRU/4bBC+RI+JPUIzUbbdMS5vDiq3UG9TK0hHOX34Kc=",
+        "lastModified": 1796419799,
+        "narHash": "sha256-HR0qoLCMuwhpR55MJ511cL9RYWIWXTUqAysSq/3gLPE=",
         "owner": "AshAmetrine",
         "repo": "zgsld-agetty",
-        "rev": "22d2d6db4da7d3c0750dd8a9cb912160b86e1757",
+        "rev": "27cc15a90981421445c4717dbb5b47af62436cd7",
         "type": "github"
       },
       "original": {
