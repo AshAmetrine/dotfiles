@@ -47,6 +47,12 @@
     };
     keymaps = [
       {
+        action = "<Cmd>filetype detect<CR>";
+        key = "<leader>rf";
+        mode = "n";
+        desc = "Refresh filetype";
+      }
+      {
         key = "<C-n>";
         mode = "t";
         action = "<Cmd>NvimTreeToggle<CR>";
@@ -307,7 +313,7 @@
       openOnSetup = false;
       mappings = {
         toggle = "<C-n>";
-        refresh = "<leader>r";
+        refresh = "<leader>rt";
         findFile = "<leader>n";
       };
       setupOpts = {
