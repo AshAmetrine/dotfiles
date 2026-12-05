@@ -59,6 +59,8 @@
   };
 
   services = {
+    getty.helpLine = lib.mkForce "";
+
     xserver = {
       xkb.layout = "gb";
       videoDrivers = [ "modesetting" ];
