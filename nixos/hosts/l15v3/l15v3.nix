@@ -1,4 +1,5 @@
 {
+  config,
   lib,
   pkgs,
   ...
@@ -58,9 +59,13 @@
       ];
   };
 
-  services = {
-    getty.helpLine = lib.mkForce "";
+  environment.etc.issue.text = ''
 
+    \e{bold}${lib.removeSuffix "\n" config.services.getty.greetingLine}\e{reset}
+
+  '';
+
+  services = {
     xserver = {
       xkb.layout = "gb";
       videoDrivers = [ "modesetting" ];
