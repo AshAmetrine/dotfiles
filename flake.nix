@@ -127,23 +127,12 @@
           system = "x86_64-linux";
           modules = [ ./nixos/hosts/installation/installation.nix ];
         };
-        codexVM = nixpkgs.lib.nixosSystem {
-          system = "x86_64-linux";
-          modules = [
-            nixpkgs-overlay-module
-            ./nixos/hosts/codex-vm/vm.nix
-          ];
-        };
       };
 
       apps = forAllSystems (system: {
         disko = {
           type = "app";
           program = "${disko.packages.${system}.disko}/bin/disko";
-        };
-        codex-vm = {
-          type = "app";
-          program = "${self.nixosConfigurations.codexVM.config.system.build.vm}/bin/run-codex-vm-vm";
         };
       });
 
