@@ -55,3 +55,8 @@ clone-from = [
 ]
 ghclone = ["clone-from", "github.com"]
 cbclone = ["clone-from", "codeberg.org"]
+
+[signing]
+backend = "gpg"
+behavior = "own"
+key = "BE6A59BC96ABE7B5B507ECE83C6433DF2A247156"
