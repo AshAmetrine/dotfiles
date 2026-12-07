@@ -89,7 +89,16 @@
         silent = false;
       }
       {
-        action = "function() require('conform').format({ async = true, timeout_ms = 1000 }) end";
+        action = ''
+          function()
+            local opts = { async = true, timeout_ms = 1000, quiet = true }
+            require('conform').format(opts, function(err)
+              if err then
+                vim.notify(err, vim.log.levels.ERROR)
+              end
+            end)
+          end
+        '';
         key = "<leader>f";
         mode = "n";
         desc = "Format buffer with conform";
@@ -294,6 +303,7 @@
       setupOpts = {
         default_format_opts.lsp_format = "fallback";
         format_on_save = {
+          quiet = true;
           timeout_ms = 1000;
         };
         format_after_save = null;
