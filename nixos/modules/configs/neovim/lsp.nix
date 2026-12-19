@@ -1,3 +1,4 @@
+{ ... }:
 {
   vim = {
     keymaps = [
@@ -33,7 +34,8 @@
         clangd.enable = true;
         nixd.enable = true;
         ts_ls.enable = true;
-        lua_ls.enable = true;
+        emmylua_ls.enable = true;
+
         pylsp = {
           enable = true;
           settings = {
