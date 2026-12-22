@@ -77,6 +77,22 @@
         "url": "https://git.lix.systems/lix-project/flake-compat.git"
       }
     },
+    "flake-compat_2": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1696426674,
+        "narHash": "sha256-kvjfFW7WAETZlt09AgDn1MrtKzP7t90Vf7vypd3OL1U=",
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "rev": "0f9255e01c2351cc7d116c072cb317785dd33b33",
+        "type": "github"
+      },
+      "original": {
+        "owner": "edolstra",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
     "flake-utils": {
       "inputs": {
         "systems": "systems"
@@ -190,8 +206,8 @@
         "mypkgs-ash": "mypkgs-ash",
         "nixpkgs": "nixpkgs",
         "nvf": "nvf",
-        "wrappers": "wrappers",
-        "zgsld-agetty": "zgsld-agetty"
+        "tily": "tily",
+        "wrappers": "wrappers"
       }
     },
     "systems": {
@@ -210,16 +226,17 @@
       }
     },
     "systems_2": {
+      "flake": false,
       "locked": {
-        "lastModified": 1759980790,
-        "narHash": "sha256-5ozSNqa0xqPr9a/N9jcd030L6332j6JycMgsEL43mLI=",
-        "owner": "nix-values",
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "owner": "nix-systems",
         "repo": "default",
-        "rev": "64c5b4e39f20580aa2a51b898951edf8fde842c0",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
         "type": "github"
       },
       "original": {
-        "owner": "nix-values",
+        "owner": "nix-systems",
         "repo": "default",
         "type": "github"
       }
@@ -239,19 +256,58 @@
         "type": "github"
       }
     },
+    "systems_4": {
+      "locked": {
+        "lastModified": 1759980790,
+        "narHash": "sha256-5ozSNqa0xqPr9a/N9jcd030L6332j6JycMgsEL43mLI=",
+        "owner": "nix-values",
+        "repo": "default",
+        "rev": "64c5b4e39f20580aa2a51b898951edf8fde842c0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-values",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "tily": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "treefmt-nix": "treefmt-nix",
+        "zig-overlay": "zig-overlay",
+        "zig2nix": "zig2nix",
+        "zls-flake": "zls-flake"
+      },
+      "locked": {
+        "lastModified": 1797975294,
+        "narHash": "sha256-0nRcSWb4w3NSRIRF9Jj63VNsEnDntKJJfx4IPZ8qX98=",
+        "owner": "AshAmetrine",
+        "repo": "tily",
+        "rev": "3d1a3b89326899b62945e2cfc9a8aaf4aea617f7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AshAmetrine",
+        "repo": "tily",
+        "type": "github"
+      }
+    },
     "treefmt-nix": {
       "inputs": {
         "nixpkgs": [
-          "zgsld-agetty",
+          "tily",
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1795894162,
-        "narHash": "sha256-gd/ELBtxxNGVD6f4pGBsQw3E/Yd6u0qfbZHT2E7NGvQ=",
+        "lastModified": 1796678579,
+        "narHash": "sha256-2Q/NnIZQfZPvRPTXRUA0+3CCPJ8MvgqtYmSM3Q+wz0s=",
         "owner": "numtide",
         "repo": "treefmt-nix",
-        "rev": "36bb2486e0426bb2b4bee60f62378aa45f8a74e2",
+        "rev": "a6b1779a5e91ce6f4533c1dba3317c5f2d71510a",
         "type": "github"
       },
       "original": {
@@ -265,7 +321,7 @@
         "nixpkgs": [
           "nixpkgs"
         ],
-        "systems": "systems_2"
+        "systems": "systems_4"
       },
       "locked": {
         "lastModified": 1785376049,
@@ -281,33 +337,10 @@
         "type": "github"
       }
     },
-    "zgsld-agetty": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ],
-        "treefmt-nix": "treefmt-nix",
-        "zig2nix": "zig2nix",
-        "zls-flake": "zls-flake"
-      },
-      "locked": {
-        "lastModified": 1796419799,
-        "narHash": "sha256-HR0qoLCMuwhpR55MJ511cL9RYWIWXTUqAysSq/3gLPE=",
-        "owner": "AshAmetrine",
-        "repo": "zgsld-agetty",
-        "rev": "27cc15a90981421445c4717dbb5b47af62436cd7",
-        "type": "github"
-      },
-      "original": {
-        "owner": "AshAmetrine",
-        "repo": "zgsld-agetty",
-        "type": "github"
-      }
-    },
     "zig-flake": {
       "inputs": {
         "nixpkgs": [
-          "zgsld-agetty",
+          "tily",
           "zls-flake",
           "nixpkgs"
         ]
@@ -326,32 +359,56 @@
         "type": "github"
       }
     },
+    "zig-overlay": {
+      "inputs": {
+        "flake-compat": "flake-compat_2",
+        "nixpkgs": [
+          "tily",
+          "nixpkgs"
+        ],
+        "systems": "systems_2"
+      },
+      "locked": {
+        "lastModified": 1796472925,
+        "narHash": "sha256-2OF2BIbgnfokImtJGIwonYJBPs1d1t2VrdJhfK6vovs=",
+        "owner": "mitchellh",
+        "repo": "zig-overlay",
+        "rev": "747411cf7dbe4af9743c6ba1a32845d7a7a69364",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mitchellh",
+        "repo": "zig-overlay",
+        "type": "github"
+      }
+    },
     "zig2nix": {
       "inputs": {
         "flake-utils": "flake-utils_2",
         "nixpkgs": [
-          "zgsld-agetty",
+          "tily",
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1795933076,
-        "narHash": "sha256-j5jcxlL21Dhy+gXOu5JvXoOAEkKi8wVzAYZQj5i4XNk=",
+        "lastModified": 1794720902,
+        "narHash": "sha256-snPLvU9CZdUTOx+3pgJw/Z5Ubln4L2wk1/uBymjiD0c=",
         "owner": "Cloudef",
         "repo": "zig2nix",
-        "rev": "6f2f1cfe106991853136c85b5c5a98c946e1206b",
+        "rev": "a3aaa994170c632615e72d4e955fc212c04b3a93",
         "type": "github"
       },
       "original": {
         "owner": "Cloudef",
         "repo": "zig2nix",
+        "rev": "a3aaa994170c632615e72d4e955fc212c04b3a93",
         "type": "github"
       }
     },
     "zls-flake": {
       "inputs": {
         "nixpkgs": [
-          "zgsld-agetty",
+          "tily",
           "nixpkgs"
         ],
         "zig-flake": "zig-flake"

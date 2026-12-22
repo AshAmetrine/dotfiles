@@ -16,8 +16,8 @@
     };
 
     # Remote flake modules
-    zgsld-agetty = {
-      url = "github:AshAmetrine/zgsld-agetty";
+    tily = {
+      url = "github:AshAmetrine/tily";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -53,7 +53,7 @@
       ash-quickshell-flake,
       codex-cli-nix,
       wrappers,
-      zgsld-agetty,
+      tily,
     }:
     let
       lib = nixpkgs.lib;
@@ -106,7 +106,7 @@
             nixpkgs-overlay-module
             disko.nixosModules.disko
             wrappers.nixosModules.system-wrappers
-            zgsld-agetty.nixosModules.default
+            tily.nixosModules.default
 
             ./nixos/hosts/l15v3/l15v3.nix
             ./nixos/hosts/l15v3/disko.nix

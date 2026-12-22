@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ pkgs, ... }:
 {
   imports = [
     ../overlays/waylock.nix
@@ -54,15 +54,13 @@
 
   i18n.inputMethod.fcitx5.waylandFrontend = true;
 
-  services = {
-    zgsld-agetty = {
+  services.displayManager = {
+    defaultSession = "niri";
+    tily = {
       enable = true;
-      session = {
-        type = "wayland";
-        command = "${config.programs.niri.package}/bin/niri-session";
-        # The wrapper can exit before the compositor during shutdown.
-        logoutCommand = "${pkgs.systemd}/bin/systemctl --user stop niri.service";
-      };
+      configFile = ./configs/tily/init.lua;
+      # The wrapper can exit before the compositor during shutdown.
+      settings.session.logout_command = "${pkgs.systemd}/bin/systemctl --user stop niri.service";
     };
   };
 
