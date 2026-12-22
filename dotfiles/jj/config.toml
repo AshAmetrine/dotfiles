@@ -7,8 +7,14 @@ email = "me@ashametrine.dev"
 [ui.movement]
 edit = true
 
+[signing]
+backend = "gpg"
+behavior = "drop"
+key = "BE6A59BC96ABE7B5B507ECE83C6433DF2A247156"
+
 [revsets]
 bookmark-advance-to = "closest_pushable(@)"
+git-sign-on-push = "~signed() & mine()"
 
 [revset-aliases]
 "branch_start(to)" = "roots(trunk()..to)"
@@ -55,8 +61,3 @@ clone-from = [
 ]
 ghclone = ["clone-from", "github.com"]
 cbclone = ["clone-from", "codeberg.org"]
-
-[signing]
-backend = "gpg"
-behavior = "own"
-key = "BE6A59BC96ABE7B5B507ECE83C6433DF2A247156"
